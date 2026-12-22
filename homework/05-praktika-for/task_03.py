@@ -34,3 +34,12 @@
 #   Пятёрок: 0
 
 # Решение
+vsego_ocenok = int(input("Введите количество оценок: "))
+total = 0
+
+for i in range(1,vsego_ocenok+1,1):
+    number = int(input("Введите оценку:"))
+    if number == 5:
+        total += 1
+
+print(input(f"Пятёрок: {total}"))
