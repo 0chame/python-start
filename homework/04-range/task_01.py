@@ -26,3 +26,8 @@
 #   
 
 # Решение
+number = int(input("Введите натуральное число: "))
+
+for numbers in range (2,number+1,2):
+    print(numbers, end=" ")
+print()

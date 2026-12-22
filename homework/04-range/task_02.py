@@ -31,3 +31,7 @@
 #   0
 
 # Решение
+time = int(input("Введите время до сигнала(n => 0): "))
+
+for timer in range(time,0-1,-3):
+    print(timer)
