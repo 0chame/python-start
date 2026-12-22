@@ -26,3 +26,7 @@
 #   Призёры: XYZ
 
 # Решение
+text = input("Результаты: ")
+first_three = slice(0, 3)
+
+print(f"Призеры: {text[first_three]}")

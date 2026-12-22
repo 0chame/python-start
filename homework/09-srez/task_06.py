@@ -29,3 +29,8 @@
 #   С конца:
 
 # Решение
+text = input("Дни: ")
+every_second = slice(0, None, 2)
+
+print(f"Каждый второй: {text[every_second]}")
+print(f"С конца: {text[::-1]}")

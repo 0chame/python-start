@@ -24,3 +24,8 @@
 #   Цвет: WHT
 
 # Решение
+code = input("Код: ")
+
+print(f"Вид: {code[0:2:]}")
+print(f"Номер: {code[3:-4:]}")
+print(f"Цвет: {code[-3::]}")

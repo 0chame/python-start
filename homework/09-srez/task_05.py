@@ -20,3 +20,8 @@
 #   Поезд 0750, вагон 12, класс K, место C
 
 # Решение
+code = input("Код: ")
+train = slice(0, 4)
+vagon = slice(5, 7)
+
+print(f"Поезд {code[train]}, вагон {code[vagon]}, класс {code[4]}, место {code[-1]}")

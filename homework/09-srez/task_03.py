@@ -41,3 +41,18 @@
 #   [8, 6, 4]
 
 # Решение
+start = int(input("Начало: "))
+stop = int(input("Конец: "))
+step = int(input("Шаг: "))
+lists = []
+
+s = slice(start, stop, step)
+
+print(f"start: {s.start}")
+print(f"stop: {s.stop}")
+print(f"step: {s.step}")
+
+for i in range(start,stop,step):
+    lists.append(i)
+
+print(f"{lists}")
