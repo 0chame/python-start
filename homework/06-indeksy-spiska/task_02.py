@@ -32,3 +32,11 @@
 #   3: 5
 
 # Решение
+score = []
+
+for i in range(4):
+    number = int(input("счетчик воды: "))
+    score.append(number)
+
+for i in range(len(score)):
+    print(f"{i}: {score[i]}")

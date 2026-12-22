@@ -41,3 +41,16 @@
 #   Дней роста: 0
 
 # Решение
+sell = []
+
+for i in range(6):
+    sells = int(input("Число продаж: "))
+    sell.append(sells)
+
+day = 0
+
+for i in range(1,len(sell)):
+    if sell[i] > sell[i-1]:
+        day +=1
+
+print(f"День роста: {day}")

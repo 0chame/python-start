@@ -32,3 +32,12 @@
 #   4) d
 
 # Решение
+# Решение
+products = []
+
+for i in range(4):
+    product = input("Товар: ")
+    products.append(product)
+
+for i in range(len(products)):
+    print(f"{i + 1}) {products[i]}")

@@ -36,3 +36,14 @@
 #   7
 
 # Решение
+# Решение
+prices = []
+
+for i in range(5):
+    price = int(input("Цена: "))
+    prices.append(price)
+
+prices.reverse()
+
+for i in range(len(prices)):
+    print(prices[i])

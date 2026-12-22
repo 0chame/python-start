@@ -26,3 +26,14 @@
 #   [5, 5, 5, 5]
 
 # Решение
+# Решение
+balls = []
+
+for i in range(4):
+    ball = int(input("Балл: "))
+    balls.append(ball)
+
+for i in range(len(balls)):
+    balls[i] += 5
+
+print(f"Новые баллы: {balls}")
