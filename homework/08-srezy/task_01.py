@@ -30,3 +30,10 @@
 #   [7, 7, 7]
 
 # Решение
+numbers = []
+
+for i in range(6):
+    number = int(input("Номер заказов: "))
+    numbers.append(number)
+
+print(f"Первые три: {numbers[0:3:]}")

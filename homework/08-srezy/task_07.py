@@ -38,3 +38,12 @@
 #   Итоговая оценка: 1.00
 
 # Решение
+scores = []
+
+for i in range(5):
+    score = int(input("Оценка: "))
+    scores.append(score)
+
+total = sum(scores[1:-1]) / 3
+
+print(f"Итоговая оценка: {total:.2f}")

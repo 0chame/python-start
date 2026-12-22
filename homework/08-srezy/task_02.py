@@ -30,3 +30,10 @@
 #   [1, 1]
 
 # Решение
+measurements = []
+
+for i in range(6):
+    measurement = int(input("Замер: "))
+    measurements.append(measurement)
+
+print(f"Последние два: {measurements[-2:]}")

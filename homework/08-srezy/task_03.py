@@ -32,3 +32,10 @@
 #   [9, 7, 5, 3]
 
 # Решение
+shifts = []
+
+for i in range(7):
+    shift = int(input("Смена: "))
+    shifts.append(shift)
+
+print(f"Каждая вторая: {shifts[::2]}")
