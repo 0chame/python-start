@@ -32,3 +32,16 @@
 #   Заказов нет
 
 # Решение
+n = int(input("Количество заказов: "))
+buy = []
+
+for i in range(n):
+    b = input("Оплачен заказ: ")
+    buy.append(b)
+
+if n == 0:
+    print("Заказов нет")
+elif all(sell == "да" for sell in buy):
+    print("Все оплачено")
+else:
+    print("Есть не оплаченное")

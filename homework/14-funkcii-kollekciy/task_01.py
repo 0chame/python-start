@@ -32,3 +32,12 @@
 #   
 
 # Решение
+n = int(input("количество покупателей: "))
+name = []
+
+for i in range(n):
+    names = input("Имена: ")
+    name.append(names)
+
+for index, name in enumerate(name):
+    print(f"{index+1}. {name}")
