@@ -32,3 +32,8 @@
 #   0
 
 # Решение
+a = int(input("Введите число a: "))
+b = int(input("Введите число b: "))
+
+print(a and b)
+print(a or b)
