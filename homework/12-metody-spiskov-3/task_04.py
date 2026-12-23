@@ -24,3 +24,12 @@
 #   []
 
 # Решение
+country = int(input("Количество покупок: "))
+spisoc = []
+
+for i in range(country):
+    buy = input("Название покупки: ")
+    spisoc.append(buy)
+del spisoc[-1]
+
+print(f"{spisoc}")
