@@ -34,3 +34,13 @@
 #   Пятёрок: 0
 
 # Решение
+n = int(input("Количество оценок: "))
+results = []
+
+for i in range(n):
+    grade = int(input("Введите оценку: "))
+    results.append(grade == 5)
+
+count = sum(results)
+
+print(f"Пятёрок: {count}")
