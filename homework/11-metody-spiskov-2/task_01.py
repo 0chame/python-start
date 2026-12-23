@@ -10,7 +10,7 @@
 # Пример 1
 # Ввод:
 #   3
-#   да
+#   да 
 #   нет
 #   может быть
 # Вывод:
@@ -26,3 +26,13 @@
 #   []
 
 # Решение
+n = int(input("Количество ответов: "))
+otvet = []
+
+for i in range(n):
+    otvets = input("Ответ: ")
+    otvet.append(otvets)
+
+remove = otvet.pop(-1)
+print(f"Убран: {remove}")
+print(f"{otvet}")

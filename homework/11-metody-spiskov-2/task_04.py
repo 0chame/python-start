@@ -32,3 +32,13 @@
 #   []
 
 # Решение
+n = int(input("Количество оценок: "))
+counter = []
+
+for i in range(n):
+    counters = int(input("Показание счетчика: "))
+    counter.append(counters)
+
+counter.sort()
+
+print(f"{counter}")

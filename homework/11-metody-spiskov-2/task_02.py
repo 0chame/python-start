@@ -1,3 +1,4 @@
+
 # ДЗ 11, задача 2 «Вызов следующего клиента» (базовая)
 # Задачник, задача 3.11.2: https://python-theory-makarov.vercel.app/zadachnik/3-11/index.html#p2
 #
@@ -26,3 +27,13 @@
 #   []
 
 # Решение
+n = int(input("Стоят в электрической очереди: "))
+ochered = []
+
+for i in range(n):
+    ochereds = input("Талон клиента: ")
+    ochered.append(ochereds)
+
+remove = ochered.pop(0)
+print(f"Вызван: {remove}")
+print(f"{ochered}")
